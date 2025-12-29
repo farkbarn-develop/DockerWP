@@ -1,0 +1,4 @@
+docker compose up #uso normal
+docker compose up -d #uso liberando la consola
+docker compose down #detiene procesos y borra la información
+docker compose stop #detiene los contenedores lanzados con docker compose up
